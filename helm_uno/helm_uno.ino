@@ -96,6 +96,11 @@ void handleLine(char *line) {
     return;
   }
 
+  if (line[0] == 'V' && line[1] == '\0') {
+    Serial.println(F("INFO helm-uno 1.0 diff_drive watchdog_ms=350"));
+    return;
+  }
+
   if (line[0] == 'M' && line[1] == ' ') {
     // Format: M <left_pwm> <right_pwm> <2-hex-xor-of-prefix-before-last-space>
     char *lastSpace = strrchr(line, ' ');

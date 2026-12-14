@@ -14,3 +14,4 @@ arduino-cli upload -p /dev/serial/by-id/usb-Arduino* --fqbn arduino:avr:uno helm
 - `M <left_pwm> <right_pwm> <xor_hex>` — set wheel PWM (`-255..255`)
 - `S` — stop both wheels immediately
 - `P` — query current wheel PWM, direction (`F`/`R`/`S`), and E-Stop state
+- `V` — query firmware version and capabilities (`INFO helm-uno 1.0 ...`)
